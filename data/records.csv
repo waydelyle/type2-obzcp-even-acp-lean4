@@ -1,0 +1,44 @@
+N,m,Z,status,method,lean_theorem,notes
+3,1,2,prior_art,golay_neighbor_or_published,Zcp.golay_obzcp_left/right,Published optimal (Gu et al. 2021 <= 53; KLT 2020 m <= 25)
+5,2,3,prior_art,golay_neighbor_or_published,Zcp.golay_obzcp_left/right,Published optimal (Gu et al. 2021 <= 53; KLT 2020 m <= 25)
+7,3,4,prior_art,golay_neighbor_or_published,Zcp.golay_obzcp_left/right,Published optimal (Gu et al. 2021 <= 53; KLT 2020 m <= 25)
+9,4,5,prior_art,golay_neighbor_or_published,Zcp.golay_obzcp_left/right,Published optimal (Gu et al. 2021 <= 53; KLT 2020 m <= 25)
+11,5,6,prior_art,published_gu_klt,,Published optimal (Gu et al. 2021 <= 53; KLT 2020 m <= 25)
+13,6,7,prior_art,published_gu_klt,,Published optimal (Gu et al. 2021 <= 53; KLT 2020 m <= 25)
+15,7,8,prior_art,golay_neighbor_or_published,Zcp.golay_obzcp_left/right,Published optimal (Gu et al. 2021 <= 53; KLT 2020 m <= 25)
+17,8,9,prior_art,golay_neighbor_or_published,Zcp.golay_obzcp_left/right,Published optimal (Gu et al. 2021 <= 53; KLT 2020 m <= 25)
+19,9,10,prior_art,golay_neighbor_or_published,Zcp.golay_obzcp_left/right,Published optimal (Gu et al. 2021 <= 53; KLT 2020 m <= 25)
+21,10,11,prior_art,golay_neighbor_or_published,Zcp.golay_obzcp_left/right,Published optimal (Gu et al. 2021 <= 53; KLT 2020 m <= 25)
+23,11,12,prior_art,published_gu_klt,,Published optimal (Gu et al. 2021 <= 53; KLT 2020 m <= 25)
+25,12,13,prior_art,published_gu_klt,,Published optimal (Gu et al. 2021 <= 53; KLT 2020 m <= 25)
+27,13,14,prior_art,published_gu_klt,,Published optimal (Gu et al. 2021 <= 53; KLT 2020 m <= 25)
+29,14,15,prior_art,published_gu_klt,,Published optimal (Gu et al. 2021 <= 53; KLT 2020 m <= 25)
+31,15,16,prior_art,golay_neighbor_or_published,Zcp.golay_obzcp_left/right,Published optimal (Gu et al. 2021 <= 53; KLT 2020 m <= 25)
+33,16,17,prior_art,golay_neighbor_or_published,Zcp.golay_obzcp_left/right,Published optimal (Gu et al. 2021 <= 53; KLT 2020 m <= 25)
+35,17,18,prior_art,published_gu_klt,,Published optimal (Gu et al. 2021 <= 53; KLT 2020 m <= 25)
+37,18,19,prior_art,published_gu_klt,,Published optimal (Gu et al. 2021 <= 53; KLT 2020 m <= 25)
+39,19,20,prior_art,golay_neighbor_or_published,Zcp.golay_obzcp_left/right,Published optimal (Gu et al. 2021 <= 53; KLT 2020 m <= 25)
+41,20,21,prior_art,golay_neighbor_or_published,Zcp.golay_obzcp_left/right,Published optimal (Gu et al. 2021 <= 53; KLT 2020 m <= 25)
+43,21,22,prior_art,published_gu_klt,,Published optimal (Gu et al. 2021 <= 53; KLT 2020 m <= 25)
+45,22,23,prior_art,published_gu_klt,,Published optimal (Gu et al. 2021 <= 53; KLT 2020 m <= 25)
+47,23,24,prior_art,published_gu_klt,,Published optimal (Gu et al. 2021 <= 53; KLT 2020 m <= 25)
+49,24,25,prior_art,published_gu_klt,,Published optimal (Gu et al. 2021 <= 53; KLT 2020 m <= 25)
+51,25,26,prior_art,golay_neighbor_or_published,Zcp.golay_obzcp_left/right,Published optimal (Gu et al. 2021 <= 53; KLT 2020 m <= 25)
+53,26,27,prior_art,golay_neighbor_or_published,Zcp.golay_obzcp_left/right,Published optimal (Gu et al. 2021 <= 53; KLT 2020 m <= 25)
+55,27,28,earlier_stage_first_published,direct_search_earlier_stage,Zcp.obzcp55_valid,Outside all listed templates; earlier unpublished stage of this project
+57,28,29,earlier_stage_first_published,direct_search_earlier_stage,Zcp.obzcp57_valid,Outside all listed templates; earlier unpublished stage of this project
+59,29,30,earlier_stage_first_published,direct_search_earlier_stage,Zcp.obzcp59_valid,Outside all listed templates; earlier unpublished stage of this project
+61,30,31,earlier_stage_first_published,direct_search_earlier_stage,Zcp.obzcp61_valid,Chen-Li 64-3 bibliographic caveat (literal 3-del: 0 optimal on B-F census)
+63,31,32,prior_art,golay_neighbor_2G_pm_1,Zcp.golay_obzcp_left/right,Known Golay neighbor 2G +/- 1 (Gu et al. Thms 5-6; KLT Prop 4.5)
+65,32,33,prior_art,golay_neighbor_2G_pm_1,Zcp.golay_obzcp_left/right,Known Golay neighbor 2G +/- 1 (Gu et al. Thms 5-6; KLT Prop 4.5)
+67,33,34,new_optimal,spectral_half_word,Zcp.obzcp67_valid,Prior Z-optimal only (Shen 2019; Tian 2021; Lin 2023; 2022EAL2071); full optimality new
+69,34,35,new_optimal,spectral_half_word,Zcp.obzcp69_valid,Extends continuous run to N=3..69; outside all listed templates
+73,36,37,new_optimal,spectral_half_word,Zcp.obzcp73_valid,Outside all listed templates
+79,39,40,prior_art,golay_neighbor_2G_pm_1,Zcp.golay_obzcp_left/right,Known Golay neighbor 2G +/- 1 (Gu et al. Thms 5-6; KLT Prop 4.5)
+81,40,41,prior_art,golay_neighbor_2G_pm_1,Zcp.golay_obzcp_left/right,Known Golay neighbor 2G +/- 1 (Gu et al. Thms 5-6; KLT Prop 4.5)
+95,47,48,new_optimal,gap2_doubling_turyn,Zcp.obzcp95_valid,From classical Turyn TS(13) via gap2_doubling (4m+3); outside all listed templates
+97,48,49,new_optimal,single_defect_extension_turyn,Zcp.obzcp97_valid,From classical Turyn TS(13) via single_defect_extension (M=48); outside all listed templates
+103,51,52,prior_art,golay_neighbor_2G_pm_1,Zcp.golay_obzcp_left/right,Known Golay neighbor 2G +/- 1 (Gu et al. Thms 5-6; KLT Prop 4.5)
+105,52,53,prior_art,golay_neighbor_2G_pm_1,Zcp.golay_obzcp_left/right,Known Golay neighbor 2G +/- 1 (Gu et al. Thms 5-6; KLT Prop 4.5)
+111,55,56,new_optimal,gap2_doubling_turyn,Zcp.obzcp111_valid,From classical Turyn TS(15) via gap2_doubling (4m+3); outside all listed templates
+113,56,57,new_optimal,single_defect_extension_turyn,Zcp.obzcp113_valid,From classical Turyn TS(15) via single_defect_extension (M=56); outside all listed templates

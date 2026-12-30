@@ -1,0 +1,15 @@
+name = "type2_obzcp_lean4"
+version = "1.0.0"
+defaultTargets = ["ZcpCore", "ZcpTheorems", "ZcpObstructions", "ZcpWitnesses"]
+
+[[lean_lib]]
+name = "ZcpCore"
+
+[[lean_lib]]
+name = "ZcpTheorems"
+
+[[lean_lib]]
+name = "ZcpObstructions"
+
+[[lean_lib]]
+name = "ZcpWitnesses"

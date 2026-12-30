@@ -1,0 +1,23 @@
+{
+  "title": "Optimal Odd-Length Type-II Binary Z-Complementary Pairs (N = 67 to 113), Equal-Length Even Almost-Complementary Pairs (M = 48, 56), and a Pure Init-Only Lean 4.36.0 Formalization",
+  "upload_type": "dataset",
+  "description": "Verified dataset, mathematical manuscript, standalone verification suite, and pure Init-only Lean 4.36.0 formalization (137 public theorems, zero Mathlib, zero sorry, zero native_decide, standard axioms only) covering seven newly constructed optimal odd-length Type-II binary Z-complementary pairs (N = 67, 69, 73, 95, 97, 111, 113) alongside four earlier-stage consolidated witnesses (N = 55, 57, 59, 61) extending the continuous optimal run to N = 3..69 (43 verified odd lengths through N = 113), equal-length even almost-complementary pairs for Katz-Lee-Trunov Question 4.6 (bridge covering M = 8, 12, 16, 20, 24, 28, 48, 56), exhaustive N = 3..15 non-concatenation class counts, a deduplicated Borwein-Ferguson literal 3-entry deletion audit (678.1B distinct pairs at L >= 40), and supporting periodic Golay pair ordinary-multiplier restrictions.",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)",
+      "orcid": "0009-0002-3379-4540"
+    }
+  ],
+  "license": "MIT",
+  "version": "v1.0.0",
+  "keywords": [
+    "Z-complementary pairs",
+    "Type-II OB-ZCP",
+    "almost-complementary pairs",
+    "Turyn sequences",
+    "Golay pairs",
+    "Lean 4",
+    "aperiodic autocorrelation"
+  ]
+}
